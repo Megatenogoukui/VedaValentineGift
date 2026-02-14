@@ -1,5 +1,4 @@
-import React, { useState } from 'react';
-
+import { useState } from 'react';
 const Reasons = () => {
   const reasons = [
     { icon: '✨', title: 'Your Smile', text: 'It lights up my entire world and makes everything better' },
