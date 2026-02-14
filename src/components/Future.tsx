@@ -15,8 +15,10 @@ const Future = () => {
             alt="Our future together"
             onError={(e) => {
               const target = e.target as HTMLImageElement;
-              target.parentElement.innerHTML =
-                "<div class='placeholder-image'><span>Add your photo here:<br>photos/future.jpg</span></div>";
+            if (target.parentElement) {
+                target.parentElement.innerHTML =
+                  "<div class='placeholder-image'><span>Add your photo here:<br>photos/future.jpg</span></div>";
+              }
             }}
           />
         </div>
