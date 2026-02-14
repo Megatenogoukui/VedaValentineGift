@@ -1,11 +1,11 @@
 const Gallery = () => {
   const photos = [
-    { src: 'Images/IMG_9406.JPG', caption: 'Us, in our golden moment.' },
-    { src: 'Images/IMG_9120.JPG', caption: 'Carrying my whole world.' },
-    { src: 'Images/IMG_8462.JPG', caption: 'First drink, but I was already high on you.' },
-    { src: 'Images/IMG_7667.JPG', caption: 'Just my Dukkar being cute.' },
-    { src: 'Images/IMG_0354.jpg', caption: 'Watching others get married, dreaming of us.' },
-    { src: 'Images/IMG_0400.JPG', caption: 'In her arms, even the waves feel calm.' },
+    { src: 'https://res.cloudinary.com/dvwb1vnub/image/upload/v1771073150/IMG_9406_kx10hr.jpg', caption: 'Us, in our golden moment.' },
+    { src: 'https://res.cloudinary.com/dvwb1vnub/image/upload/v1771073150/IMG_9120_uedenf.jpg', caption: 'Carrying my whole world.' },
+    { src: 'https://res.cloudinary.com/dvwb1vnub/image/upload/v1771073135/IMG_8462_accst6.jpg', caption: 'First drink, but I was already high on you.' },
+    { src: 'https://res.cloudinary.com/dvwb1vnub/image/upload/v1771073133/IMG_7667_bfh1w5.jpg', caption: 'Just my Dukkar being cute.' },
+    { src: 'https://res.cloudinary.com/dvwb1vnub/image/upload/v1771073113/IMG_0354_zpxgr9.jpg', caption: 'Watching others get married, dreaming of us.' },
+    { src: 'https://res.cloudinary.com/dvwb1vnub/image/upload/v1771073119/IMG_0400_sopiyl.jpg', caption: 'In her arms, even the waves feel calm.' },
   ];
 
   const handleError = (e: React.SyntheticEvent<HTMLImageElement, Event>, index: number) => {

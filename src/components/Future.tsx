@@ -11,7 +11,7 @@ const Future = () => {
         </p>
         <div className="future-image">
           <img
-            src="Images/IMG_0427.JPG"
+            src="https://res.cloudinary.com/dvwb1vnub/image/upload/v1771073132/IMG_0427_pylldt.jpg"
             alt="Our future together"
             onError={(e) => {
               const target = e.target as HTMLImageElement;
